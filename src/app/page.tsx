@@ -22,7 +22,7 @@ const Page = () => {
       <div className="relative aspect-[4/3] w-full">
         <img src="/profile.jpg" alt="Home Image" width="600" height="400" />
         <Image
-          src="/hero.jpg"
+          src="/profile.jpg"
           alt="Homepage hero image"
           fill
           className="object-cover rounded-lg shadow"
